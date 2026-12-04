@@ -1,5 +1,5 @@
 select email
-from person
+from person 
 group by email
 having count(*)>1;
 
