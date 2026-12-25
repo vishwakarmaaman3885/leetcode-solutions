@@ -1,5 +1,3 @@
-### Aman
-
-select e.unique_id, em.name
-from employees as em
-left join employeeuni as e on em.id = e.id;
+select u.unique_id, e.name
+from employees as e
+left join employeeuni as u on e.id = u.id
