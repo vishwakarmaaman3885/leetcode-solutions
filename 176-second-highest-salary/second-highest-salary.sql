@@ -1,4 +1,4 @@
-select (select distinct salary 
+select max(salary) as SecondHighestSalary
 from employee
-order by salary desc
-limit 1 offset 1)as secondhighestsalary;
+where salary<(select max(salary) as first
+from employee);
